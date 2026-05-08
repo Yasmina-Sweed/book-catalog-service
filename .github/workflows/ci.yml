@@ -1,0 +1,6 @@
+# CI Workflow Placeholder
+# This file defines the Continuous Integration pipeline for the Book Catalog Service.
+# When a pull request is opened, GitHub Actions will:
+#   - Run linting (e.g., flake8) to enforce code style
+#   - Run unit tests (e.g., pytest) as quality gates before merging
+# This ensures only passing, clean code is merged into the main branch.
